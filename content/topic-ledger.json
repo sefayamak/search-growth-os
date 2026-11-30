@@ -2,8 +2,8 @@
   "pamistanbul": {
     "gemini ile fotoğraf yapma": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 10
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 11
     },
     "gemini fotoğraf yapma": {
       "firstSeen": "2026-09-22",
@@ -64,6 +64,11 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-23",
       "weeksOpen": 1
+    },
+    "stüdyo": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 1
     }
   },
   "pamaistudio": {
@@ -84,8 +89,8 @@
     },
     "midjourney vs stable diffusion": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 4
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 5
     },
     "kikis": {
       "firstSeen": "2026-10-12",
@@ -94,8 +99,8 @@
     },
     "stable diffusion vs midjourney": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 1
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 2
     }
   },
   "spryhand": {
@@ -133,6 +138,16 @@
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-11-23",
       "weeksOpen": 3
+    },
+    "airbnb calculator google sheets": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 1
+    },
+    "airbnb profit calculator excel": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 1
     }
   },
   "decideplan": {
@@ -148,13 +163,13 @@
     },
     "budget decision tools: common mistakes and how to avoid them": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 5
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 6
     },
     "budget decision tools: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-09",
-      "weeksOpen": 4
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 5
     }
   },
   "rightlisted": {
@@ -170,13 +185,13 @@
     },
     "etsy and amazon listing grader and keyword tools: common mistakes and how to avoid them": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 5
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 6
     },
     "etsy and amazon listing grader and keyword tools: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-09",
-      "weeksOpen": 4
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 5
     }
   },
   "untitledportraits": {
@@ -197,13 +212,18 @@
     },
     "fashion, commercial and portrait photography: common mistakes and how to avoid them": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 4
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 5
     },
     "fashion, commercial and portrait photography: a beginner's guide": {
       "firstSeen": "2026-10-05",
       "lastSeen": "2026-11-09",
       "weeksOpen": 4
+    },
+    "photography prints faqs": {
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 1
     }
   },
   "myhappymade": {
@@ -219,13 +239,13 @@
     },
     "handmade crochet bags: common mistakes and how to avoid them": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-23",
-      "weeksOpen": 5
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 6
     },
     "handmade crochet bags: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-09",
-      "weeksOpen": 4
+      "lastSeen": "2026-11-30",
+      "weeksOpen": 5
     }
   }
 }
