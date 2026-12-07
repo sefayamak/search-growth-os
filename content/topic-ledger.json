@@ -2,8 +2,8 @@
   "pamistanbul": {
     "gemini ile fotoğraf yapma": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 11
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 12
     },
     "gemini fotoğraf yapma": {
       "firstSeen": "2026-09-22",
@@ -67,8 +67,8 @@
     },
     "stüdyo": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 1
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 2
     }
   },
   "pamaistudio": {
@@ -89,8 +89,8 @@
     },
     "midjourney vs stable diffusion": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     },
     "kikis": {
       "firstSeen": "2026-10-12",
@@ -99,8 +99,8 @@
     },
     "stable diffusion vs midjourney": {
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 2
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 3
     }
   },
   "spryhand": {
@@ -148,13 +148,23 @@
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-11-30",
       "weeksOpen": 1
+    },
+    "how much is my house worth to rent": {
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 1
+    },
+    "airbnb profit calculator spreadsheet": {
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 1
     }
   },
   "decideplan": {
     "budget decision tools — what actually matters": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-16",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     },
     "how to choose budget decision tools: a practical checklist": {
       "firstSeen": "2026-09-22",
@@ -168,15 +178,15 @@
     },
     "budget decision tools: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     }
   },
   "rightlisted": {
     "etsy and amazon listing grader and keyword tools — what actually matters": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-16",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     },
     "how to choose etsy and amazon listing grader and keyword tools: a practical checklist": {
       "firstSeen": "2026-09-22",
@@ -190,8 +200,8 @@
     },
     "etsy and amazon listing grader and keyword tools: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     }
   },
   "untitledportraits": {
@@ -222,15 +232,20 @@
     },
     "photography prints faqs": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 2
+    },
+    "school photography brief": {
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
       "weeksOpen": 1
     }
   },
   "myhappymade": {
     "handmade crochet bags — what actually matters": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-16",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     },
     "how to choose handmade crochet bags: a practical checklist": {
       "firstSeen": "2026-09-22",
@@ -244,8 +259,8 @@
     },
     "handmade crochet bags: a beginner's guide": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-11-30",
-      "weeksOpen": 5
+      "lastSeen": "2026-12-07",
+      "weeksOpen": 6
     }
   }
 }
